@@ -1,108 +1,55 @@
-<!-- PROFILE HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:2563EB,100:06B6D4&text=AKASH%20RAMESH&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Building%20digital%20experiences%20%7C%20Exploring%20technology&descAlignY=60&descSize=16" width="100%" />
+# Akash Ramesh
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-stack+%26+E-commerce+Builder;IT+Support+%7C+Troubleshooting;3D+Printing+%26+Electronics+Enthusiast;Turning+ideas+into+working+projects" alt="Typing SVG" />
-</a>
+**MCA graduate · IT Support · E-commerce Operations · Web Development**
 
-<p>
-  <a href="https://seiszn.in/"><img src="https://img.shields.io/badge/SEISZN-Online%20Store-111827?style=for-the-badge&logo=shopify&logoColor=white" /></a>
-  <a href="https://slicedynamics.vercel.app"><img src="https://img.shields.io/badge/SLICEDYNAMICS-3D%20Printing-0F766E?style=for-the-badge&logo=printables&logoColor=white" /></a>
-</p>
+Chennai, India · Exploring additive manufacturing and practical technology
+
+[Portfolio](https://akashr.is-a.dev/) · [LinkedIn](https://linkedin.com/in/akashr26) · [SEISZN](https://seiszn.in/)
 
 </div>
 
----
+## About me
 
-## 👋 About Me
+I enjoy troubleshooting systems, building web applications and turning ideas into practical products. My professional experience is in desktop support and self-employed e-commerce operations, alongside a remote web development internship and personal technology projects.
 
-Hey! I'm **Akash**, a technology enthusiast from **Chennai, India**. I enjoy building practical digital products, experimenting with electronics, and learning by making things.
+I'm open to remote IT support, e-commerce operations and junior web development roles, as well as entry-level 3D printing technician or machine operator opportunities in Chennai and Coimbatore.
 
-- 🛒 Building and improving e-commerce experiences.
-- 💻 Exploring web development, databases, and deployment.
-- 🖨️ Experimenting with 3D printing and product prototyping.
-- 🔧 Background in desktop support, troubleshooting, and IT operations.
-- 🌱 Always learning, testing, and shipping something new.
+## Experience
 
----
+| Role | Organisation | Period |
+|---|---|---|
+| E-commerce Operations Specialist (Self-employed) | SEISZN | Sep 2025 – Present |
+| Desktop Support Engineer | Progressive Infovision Pvt. Ltd. | Dec 2024 – Aug 2025 |
+| Web Development Intern (Remote) | Abilitt Technologies | Jul 2022 – Dec 2022 |
 
-## 🧰 Tech & Tools
+- **IT support:** Windows desktop and application troubleshooting, hardware, printers, networking, remote support, incident resolution and basic Active Directory.
+- **E-commerce:** Shopify product listings, Meesho catalog management, SKUs, inventory, variants and bulk-upload spreadsheets. Practical Shopify experience under one year.
+- **Web development:** HTML, CSS, JavaScript, React, Node.js, Express and MongoDB through internship and personal projects; exploring Next.js and TypeScript.
+- **3D printing:** Personal hands-on FDM printing using an Elegoo Neptune 4 Plus; interested in industrial machine operation, material handling, maintenance and quality control.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,tailwind,supabase,postgres,git,github,vercel,shopify,arduino,python,vscode&perline=9" />
-</p>
+## Selected projects
 
----
+| Project | What it demonstrates |
+|---|---|
+| [SEISZN](https://seiszn.in/) | My apparel storefront and self-employed e-commerce operations |
+| [Personal Portfolio](https://github.com/akash2600707/AKASH_Portfolio) | React and Node.js/Express portfolio website |
+| [Blog App](https://github.com/akash2600707/Blog-App) | Personal full-stack demo with Express, MongoDB, EJS, authentication and CRUD |
+| [Weather App](https://github.com/akash2600707/Weather-App) | React demo with a weather API and temperature conversion |
+| [Todo List App](https://github.com/akash2600707/TODO-LIST-APP) | Tutorial-inspired React learning project for task management |
+| [SliceDynamics](https://github.com/akash2600707/SLICEDYNAMICS) | 3D-printing platform development project, exploring a digital workflow for quotations and print requests |
+| [3D Printer Monitor](https://github.com/akash2600707/3d-printer-monitor) | Software prototype demonstrating simulated FDM telemetry, dashboards and print history |
 
-## 🚀 Featured Projects
+The software demos and prototypes above are portfolio projects, not claims of commercial or industrial production experience.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Education
 
-### 👕 SEISZN
-An e-commerce brand and storefront project.
+- **MCA**, Gurunanak College, Chennai (2021–2023)
+- **BCA**, Mohammed Sathak College of Arts & Science, Chennai (2018–2021)
+- Certifications: NIIT Hardware & Networking, Responsive Web Design and Web Development
 
-[![Visit SEISZN](https://img.shields.io/badge/Visit-seiszn.in-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://seiszn.in/)
-[![Repository](https://img.shields.io/badge/Source-GitHub-24292e?style=for-the-badge&logo=github)](https://github.com/akash2600707/SEISZN)
+## Connect
 
-</td>
-<td width="50%" valign="top">
+[LinkedIn](https://linkedin.com/in/akashr26) · [Portfolio](https://akashr.is-a.dev/) · [GitHub](https://github.com/akash2600707)
 
-### 🖨️ SLICEDYNAMICS
-A 3D-printing venture focused on turning concepts into physical products.
-
-[![Visit SLICEDYNAMICS](https://img.shields.io/badge/Visit-Website-0F766E?style=for-the-badge&logo=vercel&logoColor=white)](https://slicedynamics.vercel.app)
-[![Repository](https://img.shields.io/badge/Source-GitHub-24292e?style=for-the-badge&logo=github)](https://github.com/akash2600707/SLICEDYNAMICS)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧩 SZSTORE1
-An e-commerce storefront development project.
-
-[![Live Preview](https://img.shields.io/badge/Live-Preview-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://szstore-1.vercel.app)
-[![Repository](https://img.shields.io/badge/Source-GitHub-24292e?style=for-the-badge&logo=github)](https://github.com/akash2600707/SZSTORE1)
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ More in progress
-I also enjoy exploring embedded electronics, small gadgets, automation, and product ideas. More builds will appear here as they take shape.
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Overview
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=akash2600707&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akash2600707&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=akash2600707&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</div>
-
----
-
-## 🤝 Connect
-
-<div align="center">
-  <a href="https://github.com/akash2600707"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" /></a>
-  <a href="https://seiszn.in/"><img src="https://img.shields.io/badge/SEISZN-Store-111827?style=for-the-badge&logo=shopify" /></a>
-  <a href="https://slicedynamics.vercel.app"><img src="https://img.shields.io/badge/SLICEDYNAMICS-Projects-0F766E?style=for-the-badge&logo=vercel" /></a>
-</div>
-
-<div align="center">
-
-### 💬 *Curious mind. Practical builds. Continuous learning.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:06B6D4,50:2563EB,100:0F172A" width="100%" />
-
-</div>
