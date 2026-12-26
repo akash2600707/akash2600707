@@ -33,6 +33,7 @@ I'm open to remote IT support, e-commerce operations and junior web development 
 
 | Project | What it demonstrates |
 |---|---|
+| [Orange Residency OMR](https://orangeresidencyomr.com/) | Freelance client website for a hotel in Thiruporur, showcasing rooms, gallery, services and contact information |
 | [SEISZN](https://seiszn.in/) | My apparel storefront and self-employed e-commerce operations |
 | [Personal Portfolio](https://github.com/akash2600707/AKASH_Portfolio) | React and Node.js/Express portfolio website |
 | [Blog App](https://github.com/akash2600707/Blog-App) | Personal full-stack demo with Express, MongoDB, EJS, authentication and CRUD |
@@ -41,7 +42,7 @@ I'm open to remote IT support, e-commerce operations and junior web development 
 | [SliceDynamics](https://github.com/akash2600707/SLICEDYNAMICS) | 3D-printing platform development project, exploring a digital workflow for quotations and print requests |
 | [3D Printer Monitor](https://github.com/akash2600707/3d-printer-monitor) | Software prototype demonstrating simulated FDM telemetry, dashboards and print history |
 
-The software demos and prototypes above are portfolio projects, not claims of commercial or industrial production experience.
+Orange Residency OMR is freelance client work. SEISZN is my own self-employed venture. The other software demos and prototypes are portfolio projects, not claims of industrial production experience.
 
 ## Education
 
